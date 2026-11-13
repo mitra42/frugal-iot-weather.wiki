@@ -11,7 +11,7 @@ One challenge is that the optimum position for a weather sensor is high, while s
 | Generic 3-prong         | [18.43](https://www.aliexpress.com/item/1005005260411098.html) | ✔ [^2]                      | RS485     | ✔           | ✔        | Can be on long cable, but cheaper to do separate unit |
 
 
-See [Sensor](https://github.com/mitra42/frugal-iot-weather/wiki/Sensor) for other sensors.
+See [Sensor](Sensor) for other sensors.
 
 [^1]: Prices are indicative, sourced from Ali Express, 10x where available, and including shipping to Australia. 
 

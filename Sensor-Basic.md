@@ -18,5 +18,5 @@ There is little difference in accuracy, or reliability across these sensors, and
 | DS18B20          | ✔         | [€1](https://www.aliexpress.com/item/1005010115820577.html) or waterproof [€1.76](https://www.aliexpress.com/item/1005010115820577.html) | ✔                                                  | ✔        |          |                 |     |     |
 Prices are indicative, and often change, they are at 10x if we can see a price for this volume, and are Ali Express Choice which includes shipping to Australia
 
-- see [Sensor](https://github.com/mitra42/frugal-iot-weather/wiki/Sensor). for other sensors
+- see [Sensor](Sensor). for other sensors
 

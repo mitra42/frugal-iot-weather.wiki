@@ -11,4 +11,4 @@ Comments ...
 >
 > > **Mitra Ardron** (28 Oct 2026): Agreed - that cost is the key, the reliability of the cheaper commercial anemometers / vanes is the question that makes me think solid-state. It might also be possible to replicate the solid-state, the hardware isn't expensive (4 simple ultrasonic pairs at around €3 each), its the algorithms that are hard.
 
-See [Sensor](https://github.com/mitra42/frugal-iot-weather/wiki/Sensor) for other sensors.
+See [Sensor](Sensor) for other sensors.

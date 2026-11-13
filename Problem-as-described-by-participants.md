@@ -1,6 +1,6 @@
 # The problem, or aspects of it, as described by participants
 
-The summary of the problem is in [Concept](https://github.com/mitra42/frugal-iot-weather/wiki/Concept#the-problem). Below is how participants have described it, or aspects of it, starting with their comments on the concept note.
+The summary of the problem is in [Concept](Concept#the-problem). Below is how participants have described it, or aspects of it, starting with their comments on the concept note.
 
 To add your own description, add it underneath with your name.
 

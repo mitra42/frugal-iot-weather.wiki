@@ -8,4 +8,4 @@
 >
 > > **Mitra Ardron** (28 Oct 2026): Agreed - for some applications detection is sufficient. Rainfall tends to vary a lot from location to location for each rain-event so accumulated may or may not be that useful. Its an open question (also, I haven't found any affordable tipping-buckets yet)
 
-See [Sensor](https://github.com/mitra42/frugal-iot-weather/wiki/Sensor) for other sensors.
+See [Sensor](Sensor) for other sensors.

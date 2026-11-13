@@ -18,9 +18,9 @@ Commercial weather stations are simply unaffordable for smallholder farmer appli
 
 The purchase price is only part of the story. Conventional weather stations rely on moving parts - anemometers for wind speed, wind vanes for direction, tipping-bucket rain gauges - each of which requires regular maintenance, calibration, and eventual replacement. In remote or resource-constrained deployments, this maintenance cost is often prohibitive, and stations fall into disuse. The total cost of ownership is the real barrier.
 
-**More detail: [the problem, or aspects of it, as described by participants](https://github.com/mitra42/frugal-iot-weather/wiki/Problem-as-described-by-participants).**
+**More detail: [the problem, or aspects of it, as described by participants](Problem-as-described-by-participants).**
 
-See also [Tradeoffs](https://github.com/mitra42/frugal-iot-weather/wiki/Tradeoffs).
+See also [Tradeoffs](Tradeoffs).
 
 ## The Opportunity
 
@@ -42,12 +42,12 @@ The design will be fully open-source - hardware schematics, firmware, and assemb
 
 The design requires work across multiple areas.
 
-- Sensing - affordable; easy to build; reliable - see [Sensor](https://github.com/mitra42/frugal-iot-weather/wiki/Sensor)
-- [Connectivity](https://github.com/mitra42/frugal-iot-weather/wiki/Connectivity) - for a variety of contexts
-- [Power](https://github.com/mitra42/frugal-iot-weather/wiki/Power)
-- [Enclosure](https://github.com/mitra42/frugal-iot-weather/wiki/Enclosure)
-- [Installation & Local Manufacturing](https://github.com/mitra42/frugal-iot-weather/wiki/Installation-and-Local-Manufacturing)
-- Software, ecosystem integration and data processing - see [Integration](https://github.com/mitra42/frugal-iot-weather/wiki/Integration)
+- Sensing - affordable; easy to build; reliable - see [Sensor](Sensor)
+- [Connectivity](Connectivity) - for a variety of contexts
+- [Power](Power)
+- [Enclosure](Enclosure)
+- [Installation & Local Manufacturing](Installation-and-Local-Manufacturing)
+- Software, ecosystem integration and data processing - see [Integration](Integration)
 
 ## What We Are Looking For
 
